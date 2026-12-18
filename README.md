@@ -1,18 +1,20 @@
-# iRacing 한국어 스포터 팩 · Anna Kim
+# iRacing 한국어 스포터 팩 · Siwon Kim
 
 iRacing 내장 스포터의 무전과 자막을 한국어로 바꿉니다. 짧고 차분한 반말로 상황을 알려 주며, 설치 후에는 별도 앱이나 ElevenLabs 계정이 필요 없습니다.
 
-**[최신 스포터 팩 다운로드 · ZIP](https://github.com/coolofficials/iracing-korean-spotter/releases/latest/download/iracing-korean-spotter.zip)**　·　[27초 미리 듣기 · MP3](https://github.com/coolofficials/iracing-korean-spotter/releases/latest/download/preview.mp3)　·　[이전 버전과 변경 내역](https://github.com/coolofficials/iracing-korean-spotter/releases)
+**[최신 스포터 팩 다운로드 · ZIP](https://github.com/coolofficials/iracing-korean-spotter/releases/latest/download/iracing-korean-spotter.zip)**　·　[23초 미리 듣기 · MP3](https://github.com/coolofficials/iracing-korean-spotter/releases/latest/download/preview.mp3)　·　[이전 버전과 변경 내역](https://github.com/coolofficials/iracing-korean-spotter/releases)
 
-현재 버전 **3.2**　·　음성 784개　·　한글 자막　·　약 56 MB
+현재 버전 **3.3**　·　음성 784개　·　한글 자막　·　약 56 MB
 
 > GitHub의 **Code → Download ZIP**이나 **Source code (zip)**에는 음성이 들어 있지 않습니다. 위의 다운로드 링크 또는 Releases의 **iracing-korean-spotter.zip**을 이용하세요.
 
-## 3.2에서 달라진 점
+## 3.3에서 달라진 점
 
-몬자 롤링 스타트에서 출발선 통과 시점과 실제 그린 신호가 달라질 수 있어, 초기 예고를 **“출발 준비해.”**로 줄였습니다. 그린 신호와 출발 보류, 선두가 가속할 때 따라가야 하는 상황은 각각 구분합니다.
+랩타임과 간격을 읽을 때 숫자가 급하게 붙지 않도록 발음과 간격을 조정했습니다. 미리 듣기에는 **1분 42.859초**, **2분 0.284초**, 차량 번호 **101**과 **109**가 들어 있습니다.
 
-무전 21종의 음성과 자막을 다듬었습니다. 8종은 새로 합성하고 13종은 상황에 맞지 않을 수 있는 대사를 덜어냈습니다. 694개 메시지 ID는 모두 유지했습니다.
+‘분’과 ‘점’을 다시 녹음하고, ‘백’은 100에서 끝날 때와 뒤에 숫자가 이어질 때 서로 다른 녹음을 적용했습니다. WAV 15개를 수정하고 3.2의 한국어 자막과 롤링 스타트 안내를 유지했습니다.
+
+[3.3 배포본 및 변경 내역](https://github.com/coolofficials/iracing-korean-spotter/releases/tag/v3.3) · [이전 버전 3.2](https://github.com/coolofficials/iracing-korean-spotter/releases/tag/v3.2)
 
 ## 이런 무전이 나옵니다
 
@@ -30,17 +32,17 @@ iRacing 내장 스포터의 무전과 자막을 한국어로 바꿉니다. 짧�
 ## 설치하기
 
 1. 시뮬레이터를 종료하고 **iracing-korean-spotter.zip**의 압축을 풉니다.
-2. 압축을 풀면 나오는 **KoreanAnnaKimV432** 폴더를 iRacing 설치 폴더의 **sound\spcc** 아래에 넣습니다. 기존 음성 팩은 그대로 두셔도 됩니다.
-3. 시뮬레이터의 오디오 설정에서 스포터를 켜고 **Voice Pack → KoreanAnnaKimV432**를 선택합니다. 자막도 보려면 스포터 텍스트 표시를 켭니다.
+2. 압축을 풀면 나오는 **KoreanSiwonKimV33** 폴더를 iRacing 설치 폴더의 **sound\spcc** 아래에 넣습니다. 기존 음성 팩은 그대로 두셔도 됩니다.
+3. 시뮬레이터의 오디오 설정에서 스포터를 켜고 **Voice Pack → KoreanSiwonKimV33**를 선택합니다. 자막도 보려면 스포터 텍스트 표시를 켭니다.
 4. 시뮬레이터를 재시작합니다.
 
 기본 설치 위치에서는 아래 경로에 파일이 보이면 됩니다. 다른 드라이브에 설치했다면 해당 iRacing 설치 폴더를 기준으로 확인하세요.
 
 ~~~text
-C:\Program Files (x86)\iRacing\sound\spcc\KoreanAnnaKimV432\spmsg.txt
+C:\Program Files (x86)\iRacing\sound\spcc\KoreanSiwonKimV33\spmsg.txt
 ~~~
 
-- **목록에 팩이 없어요.** 폴더가 두 겹으로 만들어졌는지 확인하세요. KoreanAnnaKimV432 폴더를 열면 spmsg.txt와 WAV 파일들이 바로 보여야 합니다.
+- **목록에 팩이 없어요.** 폴더가 두 겹으로 만들어졌는지 확인하세요. KoreanSiwonKimV33 폴더를 열면 spmsg.txt와 WAV 파일들이 바로 보여야 합니다.
 - **이전 목소리가 들려요.** 새 팩을 선택한 뒤 시뮬레이터를 완전히 종료하고 다시 실행하세요.
 - **기존 팩으로 돌아가려면** 원래 쓰던 Voice Pack을 선택하고 시뮬레이터를 재시작하세요.
 
@@ -71,9 +73,9 @@ ZIP에는 개인 설정이 들어 있지 않습니다. 선두 변경과 클래�
 
 ## 검증과 피드백
 
-3.2는 오프라인에서 파일 구성과 자막을 점검하고 차량 번호 조합 8,040건을 확인했습니다. 이 공개판의 실주행과 게임 화면에서의 자릿수 및 공백 표시는 아직 검증하지 않았습니다. 게임이 숫자 조각을 조합하는 과정에서 일부 음절 경계가 들릴 수 있습니다.
+3.3은 오프라인에서 파일 구성과 자막을 점검했습니다. 소수부 두 자리 조합 100개와 세 자리 조합 1,000개의 리듬을 비교하고 차량 번호 8,040건과 시간 표기 2,164건의 파일 연결을 확인했습니다. 이 공개판의 실주행과 게임 화면에서의 자릿수 및 공백 표시는 아직 검증하지 않았습니다. 게임이 숫자 조각을 조합하는 과정에서 일부 음절 경계가 들릴 수 있습니다.
 
-[무전·자막 문제 제보하기](https://github.com/coolofficials/iracing-korean-spotter/issues/new)에서 **팩 버전, 발생 상황, 화면에 나온 숫자나 자막, 실제 들린 말**을 알려 주세요. 예를 들어 “3.2에서 대열에 합류할 때 차량 번호 111의 끝 음절이 잘 안 들려요”처럼 적어 주시면 도움이 됩니다.
+[무전·자막 문제 제보하기](https://github.com/coolofficials/iracing-korean-spotter/issues/new)에서 **팩 버전, 발생 상황, 화면에 나온 숫자나 자막, 실제 들린 말**을 알려 주세요. 예를 들어 “3.3에서 대열에 합류할 때 차량 번호 111의 끝 음절이 잘 안 들려요”처럼 적어 주시면 도움이 됩니다.
 
 ## 제작 및 이용 안내
 
@@ -85,6 +87,8 @@ ElevenLabs의 유료 Starter 플랜에서 Eleven v4와 Anna Kim 음성을 사용
 
 ## English summary
 
-This community-made Korean spotter pack for iRacing includes 784 mono WAV files and Korean captions. It uses iRacing’s message IDs for race calls, side-by-side warnings, pit instructions and spoken numbers. Version 3.2 shortens the rolling-start reminder and keeps the green flag, held start and acceleration instructions distinct.
+This community-made Korean spotter pack for iRacing includes 784 mono WAV files and Korean captions. It uses iRacing’s message IDs for race calls, side-by-side warnings, pit instructions and spoken numbers. Version 3.3 refines how the spotter reads lap times, gaps and car numbers.
+
+[Download v3.3](https://github.com/coolofficials/iracing-korean-spotter/releases/download/v3.3/iracing-korean-spotter.zip) · [Listen to the 23-second preview](https://github.com/coolofficials/iracing-korean-spotter/releases/download/v3.3/preview.mp3)
 
 The clips were synthesized with ElevenLabs’ Anna Kim voice on a paid Starter plan. The [publishing terms](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform) cover commercial use of eligible output. Please contact the maintainer through [Issues](https://github.com/coolofficials/iracing-korean-spotter/issues) to discuss integration or redistribution.
